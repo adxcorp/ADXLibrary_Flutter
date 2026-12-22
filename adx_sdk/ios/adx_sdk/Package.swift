@@ -8,7 +8,7 @@ let package = Package(
         .library(name: "adx-sdk", targets: ["adx_sdk"])
     ],
     dependencies: [
-        .package(url: "https://github.com/adxcorp/AdxLibrary_iOS_Release.git", exact: "2.9.1"),
+        .package(url: "https://github.com/adxcorp/AdxLibrary_iOS_Release.git", exact: "2.9.3"),
         .package(name: "FlutterFramework", path: "../FlutterFramework")
     ],
     targets: [
